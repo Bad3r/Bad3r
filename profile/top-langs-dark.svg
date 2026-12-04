@@ -7,7 +7,7 @@
   aria-labelledby="title desc"
 >
   <title id="title">Languages</title>
-  <desc id="desc">Languages by bytes across 92 repositories: Python 23.8%, C++ 19.5%, Rust 15.3%, C# 11.8%, TypeScript 10.2%, Nix 9.0%, Other 10.4%.</desc>
+  <desc id="desc">Languages by bytes across 92 repositories: Python 20.8%, C++ 17.1%, Rust 14.5%, C# 10.3%, Go Template 10.0%, TypeScript 8.9%, Other 18.4%.</desc>
   <style>
     text { font-family: 'Mona Sans VF', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; font-size: 14px; fill: #f0f6fc; }
     .muted { fill: #9198a1; }
@@ -27,30 +27,30 @@
   <text class="muted" x="830" y="33" text-anchor="end">Across 92 repositories</text>
   <circle cx="20" cy="61" r="4" fill="#3572A5" stroke="#ffffff26" />
   <text class="strong" x="32" y="66">Python</text>
-  <path d="M117.58 57.00H775.19A4.00 4.00 0 0 1 779.19 61.00V61.00A4.00 4.00 0 0 1 775.19 65.00H117.58Z" fill="#3572A5" stroke="#ffffff26" />
-  <text class="muted" x="787.2" y="66">23.8%</text>
+  <path d="M132.16 57.00H775.19A4.00 4.00 0 0 1 779.19 61.00V61.00A4.00 4.00 0 0 1 775.19 65.00H132.16Z" fill="#3572A5" stroke="#ffffff26" />
+  <text class="muted" x="787.2" y="66">20.8%</text>
   <circle cx="20" cy="85" r="4" fill="#f34b7d" stroke="#ffffff26" />
   <text class="strong" x="32" y="90">C++</text>
-  <path d="M117.58 81.00H656.67A4.00 4.00 0 0 1 660.67 85.00V85.00A4.00 4.00 0 0 1 656.67 89.00H117.58Z" fill="#f34b7d" stroke="#ffffff26" />
-  <text class="muted" x="668.7" y="90">19.5%</text>
+  <path d="M132.16 81.00H659.01A4.00 4.00 0 0 1 663.01 85.00V85.00A4.00 4.00 0 0 1 659.01 89.00H132.16Z" fill="#f34b7d" stroke="#ffffff26" />
+  <text class="muted" x="671.0" y="90">17.1%</text>
   <circle cx="20" cy="109" r="4" fill="#dea584" stroke="#ffffff26" />
   <text class="strong" x="32" y="114">Rust</text>
-  <path d="M117.58 105.00H537.98A4.00 4.00 0 0 1 541.98 109.00V109.00A4.00 4.00 0 0 1 537.98 113.00H117.58Z" fill="#dea584" stroke="#ffffff26" />
-  <text class="muted" x="550.0" y="114">15.3%</text>
+  <path d="M132.16 105.00H578.86A4.00 4.00 0 0 1 582.86 109.00V109.00A4.00 4.00 0 0 1 578.86 113.00H132.16Z" fill="#dea584" stroke="#ffffff26" />
+  <text class="muted" x="590.9" y="114">14.5%</text>
   <circle cx="20" cy="133" r="4" fill="#7355dd" stroke="#ffffff26" />
   <text class="strong" x="32" y="138">C#</text>
-  <path d="M117.58 129.00H441.84A4.00 4.00 0 0 1 445.84 133.00V133.00A4.00 4.00 0 0 1 441.84 137.00H117.58Z" fill="#7355dd" stroke="#ffffff26" />
-  <text class="muted" x="453.8" y="138">11.8%</text>
-  <circle cx="20" cy="157" r="4" fill="#3178c6" stroke="#ffffff26" />
-  <text class="strong" x="32" y="162">TypeScript</text>
-  <path d="M117.58 153.00H396.99A4.00 4.00 0 0 1 400.99 157.00V157.00A4.00 4.00 0 0 1 396.99 161.00H117.58Z" fill="#3178c6" stroke="#ffffff26" />
-  <text class="muted" x="409.0" y="162">10.2%</text>
-  <circle cx="20" cy="181" r="4" fill="#7e7eff" stroke="#ffffff26" />
-  <text class="strong" x="32" y="186">Nix</text>
-  <path d="M117.58 177.00H365.12A4.00 4.00 0 0 1 369.12 181.00V181.00A4.00 4.00 0 0 1 365.12 185.00H117.58Z" fill="#7e7eff" stroke="#ffffff26" />
-  <text class="muted" x="377.1" y="186">9.0%</text>
+  <path d="M132.16 129.00H449.02A4.00 4.00 0 0 1 453.02 133.00V133.00A4.00 4.00 0 0 1 449.02 137.00H132.16Z" fill="#7355dd" stroke="#ffffff26" />
+  <text class="muted" x="461.0" y="138">10.3%</text>
+  <circle cx="20" cy="157" r="4" fill="#00ADD8" stroke="#ffffff26" />
+  <text class="strong" x="32" y="162">Go Template</text>
+  <path d="M132.16 153.00H438.33A4.00 4.00 0 0 1 442.33 157.00V157.00A4.00 4.00 0 0 1 438.33 161.00H132.16Z" fill="#00ADD8" stroke="#ffffff26" />
+  <text class="muted" x="450.3" y="162">10.0%</text>
+  <circle cx="20" cy="181" r="4" fill="#3178c6" stroke="#ffffff26" />
+  <text class="strong" x="32" y="186">TypeScript</text>
+  <path d="M132.16 177.00H405.18A4.00 4.00 0 0 1 409.18 181.00V181.00A4.00 4.00 0 0 1 405.18 185.00H132.16Z" fill="#3178c6" stroke="#ffffff26" />
+  <text class="muted" x="417.2" y="186">8.9%</text>
   <circle cx="20" cy="205" r="4" fill="#ededed" stroke="#ffffff26" />
   <text class="strong" x="32" y="210">Other</text>
-  <path d="M117.58 201.00H401.45A4.00 4.00 0 0 1 405.45 205.00V205.00A4.00 4.00 0 0 1 401.45 209.00H117.58Z" fill="#ededed" stroke="#ffffff26" />
-  <text class="muted" x="413.5" y="210">10.4%</text>
+  <path d="M132.16 201.00H698.29A4.00 4.00 0 0 1 702.29 205.00V205.00A4.00 4.00 0 0 1 698.29 209.00H132.16Z" fill="#ededed" stroke="#ffffff26" />
+  <text class="muted" x="710.3" y="210">18.4%</text>
 </svg>
