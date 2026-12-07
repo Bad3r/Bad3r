@@ -35,8 +35,8 @@
   <text class="muted" x="627.5" y="90">21.6%</text>
   <circle cx="20" cy="109" r="4" fill="#7e7eff" stroke="#ffffff26" />
   <text class="strong" x="32" y="114">Nix</text>
-  <path d="M117.58 105.00H470.43A4.00 4.00 0 0 1 474.43 109.00V109.00A4.00 4.00 0 0 1 470.43 113.00H117.58Z" fill="#7e7eff" stroke="#ffffff26" />
-  <text class="muted" x="482.4" y="114">15.4%</text>
+  <path d="M117.58 105.00H471.02A4.00 4.00 0 0 1 475.02 109.00V109.00A4.00 4.00 0 0 1 471.02 113.00H117.58Z" fill="#7e7eff" stroke="#ffffff26" />
+  <text class="muted" x="483.0" y="114">15.4%</text>
   <circle cx="20" cy="133" r="4" fill="#f1e05a" stroke="#ffffff26" />
   <text class="strong" x="32" y="138">JavaScript</text>
   <path d="M117.58 129.00H333.48A4.00 4.00 0 0 1 337.48 133.00V133.00A4.00 4.00 0 0 1 333.48 137.00H117.58Z" fill="#f1e05a" stroke="#ffffff26" />
@@ -51,6 +51,6 @@
   <text class="muted" x="275.7" y="186">6.5%</text>
   <circle cx="20" cy="205" r="4" fill="#ededed" stroke="#ffffff26" />
   <text class="strong" x="32" y="210">Other</text>
-  <path d="M117.58 201.00H360.30A4.00 4.00 0 0 1 364.30 205.00V205.00A4.00 4.00 0 0 1 360.30 209.00H117.58Z" fill="#ededed" stroke="#ffffff26" />
-  <text class="muted" x="372.3" y="210">10.6%</text>
+  <path d="M117.58 201.00H360.46A4.00 4.00 0 0 1 364.46 205.00V205.00A4.00 4.00 0 0 1 360.46 209.00H117.58Z" fill="#ededed" stroke="#ffffff26" />
+  <text class="muted" x="372.5" y="210">10.6%</text>
 </svg>
