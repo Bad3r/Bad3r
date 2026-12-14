@@ -31,11 +31,11 @@
   <text class="muted" x="787.2" y="66">32.3%</text>
   <circle cx="20" cy="85" r="4" fill="#3572A5" stroke="#ffffff26" />
   <text class="strong" x="32" y="90">Python</text>
-  <path d="M117.58 81.00H537.79A4.00 4.00 0 0 1 541.79 85.00V85.00A4.00 4.00 0 0 1 537.79 89.00H117.58Z" fill="#3572A5" stroke="#ffffff26" />
+  <path d="M117.58 81.00H537.80A4.00 4.00 0 0 1 541.80 85.00V85.00A4.00 4.00 0 0 1 537.80 89.00H117.58Z" fill="#3572A5" stroke="#ffffff26" />
   <text class="muted" x="549.8" y="90">20.7%</text>
   <circle cx="20" cy="109" r="4" fill="#7e7eff" stroke="#ffffff26" />
   <text class="strong" x="32" y="114">Nix</text>
-  <path d="M117.58 105.00H413.65A4.00 4.00 0 0 1 417.65 109.00V109.00A4.00 4.00 0 0 1 413.65 113.00H117.58Z" fill="#7e7eff" stroke="#ffffff26" />
+  <path d="M117.58 105.00H413.60A4.00 4.00 0 0 1 417.60 109.00V109.00A4.00 4.00 0 0 1 413.60 113.00H117.58Z" fill="#7e7eff" stroke="#ffffff26" />
   <text class="muted" x="425.6" y="114">14.6%</text>
   <circle cx="20" cy="133" r="4" fill="#f1e05a" stroke="#ffffff26" />
   <text class="strong" x="32" y="138">JavaScript</text>
