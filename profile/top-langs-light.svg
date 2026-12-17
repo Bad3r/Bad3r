@@ -7,7 +7,7 @@
   aria-labelledby="title desc"
 >
   <title id="title">Languages</title>
-  <desc id="desc">Languages by bytes across 93 repositories: HLSL 53.0%, Rust 27.3%, Python 6.1%, Nix 4.0%, JavaScript 2.4%, C# 2.0%, Other 5.2%.</desc>
+  <desc id="desc">Languages by bytes across 93 repositories: HLSL 52.0%, Rust 28.9%, Python 5.9%, Nix 3.9%, JavaScript 2.3%, C# 1.9%, Other 5.1%.</desc>
   <style>
     text { font-family: 'Mona Sans VF', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; font-size: 14px; fill: #1f2328; }
     .muted { fill: #59636e; }
@@ -28,29 +28,29 @@
   <circle cx="20" cy="61" r="4" fill="#aace60" stroke="#1f232826" />
   <text class="strong" x="32" y="66">HLSL</text>
   <path d="M115.97 57.00H775.19A4.00 4.00 0 0 1 779.19 61.00V61.00A4.00 4.00 0 0 1 775.19 65.00H115.97Z" fill="#aace60" stroke="#1f232826" />
-  <text class="muted" x="787.2" y="66">53.0%</text>
+  <text class="muted" x="787.2" y="66">52.0%</text>
   <circle cx="20" cy="85" r="4" fill="#dea584" stroke="#1f232826" />
   <text class="strong" x="32" y="90">Rust</text>
-  <path d="M115.97 81.00H453.83A4.00 4.00 0 0 1 457.83 85.00V85.00A4.00 4.00 0 0 1 453.83 89.00H115.97Z" fill="#dea584" stroke="#1f232826" />
-  <text class="muted" x="465.8" y="90">27.3%</text>
+  <path d="M115.97 81.00H480.51A4.00 4.00 0 0 1 484.51 85.00V85.00A4.00 4.00 0 0 1 480.51 89.00H115.97Z" fill="#dea584" stroke="#1f232826" />
+  <text class="muted" x="492.5" y="90">28.9%</text>
   <circle cx="20" cy="109" r="4" fill="#3572A5" stroke="#1f232826" />
   <text class="strong" x="32" y="114">Python</text>
-  <path d="M115.97 105.00H188.75A4.00 4.00 0 0 1 192.75 109.00V109.00A4.00 4.00 0 0 1 188.75 113.00H115.97Z" fill="#3572A5" stroke="#1f232826" />
-  <text class="muted" x="200.8" y="114">6.1%</text>
+  <path d="M115.97 105.00H187.87A4.00 4.00 0 0 1 191.87 109.00V109.00A4.00 4.00 0 0 1 187.87 113.00H115.97Z" fill="#3572A5" stroke="#1f232826" />
+  <text class="muted" x="199.9" y="114">5.9%</text>
   <circle cx="20" cy="133" r="4" fill="#7e7eff" stroke="#1f232826" />
   <text class="strong" x="32" y="138">Nix</text>
-  <path d="M115.97 129.00H162.18A4.00 4.00 0 0 1 166.18 133.00V133.00A4.00 4.00 0 0 1 162.18 137.00H115.97Z" fill="#7e7eff" stroke="#1f232826" />
-  <text class="muted" x="174.2" y="138">4.0%</text>
+  <path d="M115.97 129.00H161.51A4.00 4.00 0 0 1 165.51 133.00V133.00A4.00 4.00 0 0 1 161.51 137.00H115.97Z" fill="#7e7eff" stroke="#1f232826" />
+  <text class="muted" x="173.5" y="138">3.9%</text>
   <circle cx="20" cy="157" r="4" fill="#f1e05a" stroke="#1f232826" />
   <text class="strong" x="32" y="162">JavaScript</text>
-  <path d="M115.97 153.00H142.28A4.00 4.00 0 0 1 146.28 157.00V157.00A4.00 4.00 0 0 1 142.28 161.00H115.97Z" fill="#f1e05a" stroke="#1f232826" />
-  <text class="muted" x="154.3" y="162">2.4%</text>
+  <path d="M115.97 153.00H141.83A4.00 4.00 0 0 1 145.83 157.00V157.00A4.00 4.00 0 0 1 141.83 161.00H115.97Z" fill="#f1e05a" stroke="#1f232826" />
+  <text class="muted" x="153.8" y="162">2.3%</text>
   <circle cx="20" cy="181" r="4" fill="#7355dd" stroke="#1f232826" />
   <text class="strong" x="32" y="186">C#</text>
-  <path d="M115.97 177.00H136.94A4.00 4.00 0 0 1 140.94 181.00V181.00A4.00 4.00 0 0 1 136.94 185.00H115.97Z" fill="#7355dd" stroke="#1f232826" />
-  <text class="muted" x="148.9" y="186">2.0%</text>
+  <path d="M115.97 177.00H136.56A4.00 4.00 0 0 1 140.56 181.00V181.00A4.00 4.00 0 0 1 136.56 185.00H115.97Z" fill="#7355dd" stroke="#1f232826" />
+  <text class="muted" x="148.6" y="186">1.9%</text>
   <circle cx="20" cy="205" r="4" fill="#ededed" stroke="#1f232826" />
   <text class="strong" x="32" y="210">Other</text>
-  <path d="M115.97 201.00H176.69A4.00 4.00 0 0 1 180.69 205.00V205.00A4.00 4.00 0 0 1 176.69 209.00H115.97Z" fill="#ededed" stroke="#1f232826" />
-  <text class="muted" x="188.7" y="210">5.2%</text>
+  <path d="M115.97 201.00H176.89A4.00 4.00 0 0 1 180.89 205.00V205.00A4.00 4.00 0 0 1 176.89 209.00H115.97Z" fill="#ededed" stroke="#1f232826" />
+  <text class="muted" x="188.9" y="210">5.1%</text>
 </svg>
