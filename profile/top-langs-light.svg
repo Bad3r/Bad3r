@@ -51,6 +51,6 @@
   <text class="muted" x="148.6" y="186">1.9%</text>
   <circle cx="20" cy="205" r="4" fill="#ededed" stroke="#1f232826" />
   <text class="strong" x="32" y="210">Other</text>
-  <path d="M115.97 201.00H181.30A4.00 4.00 0 0 1 185.30 205.00V205.00A4.00 4.00 0 0 1 181.30 209.00H115.97Z" fill="#ededed" stroke="#1f232826" />
-  <text class="muted" x="193.3" y="210">5.3%</text>
+  <path d="M115.97 201.00H181.36A4.00 4.00 0 0 1 185.36 205.00V205.00A4.00 4.00 0 0 1 181.36 209.00H115.97Z" fill="#ededed" stroke="#1f232826" />
+  <text class="muted" x="193.4" y="210">5.3%</text>
 </svg>
