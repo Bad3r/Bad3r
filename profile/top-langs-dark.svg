@@ -39,7 +39,7 @@
   <text class="muted" x="205.5" y="114">6.2%</text>
   <circle cx="20" cy="133" r="4" fill="#7e7eff" stroke="#ffffff26" />
   <text class="strong" x="32" y="138">Nix</text>
-  <path d="M115.97 129.00H164.93A4.00 4.00 0 0 1 168.93 133.00V133.00A4.00 4.00 0 0 1 164.93 137.00H115.97Z" fill="#7e7eff" stroke="#ffffff26" />
+  <path d="M115.97 129.00H164.87A4.00 4.00 0 0 1 168.87 133.00V133.00A4.00 4.00 0 0 1 164.87 137.00H115.97Z" fill="#7e7eff" stroke="#ffffff26" />
   <text class="muted" x="176.9" y="138">4.0%</text>
   <circle cx="20" cy="157" r="4" fill="#f1e05a" stroke="#ffffff26" />
   <text class="strong" x="32" y="162">JavaScript</text>
