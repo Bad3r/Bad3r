@@ -7,7 +7,7 @@
   aria-labelledby="title desc"
 >
   <title id="title">Languages</title>
-  <desc id="desc">Languages by bytes across 95 repositories: HLSL 50.0%, Rust 29.8%, Python 6.3%, Nix 3.5%, JavaScript 2.6%, Shell 2.5%, Other 5.5%.</desc>
+  <desc id="desc">Languages by bytes across 98 repositories: HLSL 49.8%, Rust 29.7%, Python 6.3%, Nix 3.4%, JavaScript 2.6%, Shell 2.5%, Other 5.7%.</desc>
   <style>
     text { font-family: 'Mona Sans VF', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; font-size: 14px; fill: #1f2328; }
     .muted { fill: #59636e; }
@@ -24,33 +24,33 @@
     stroke="#d1d9e0"
   />
   <text class="strong" x="16" y="33" style="font-size: 16px">Languages</text>
-  <text class="muted" x="830" y="33" text-anchor="end">Across 95 repositories</text>
+  <text class="muted" x="830" y="33" text-anchor="end">Across 98 repositories</text>
   <circle cx="20" cy="61" r="4" fill="#aace60" stroke="#1f232826" />
   <text class="strong" x="32" y="66">HLSL</text>
   <path d="M115.97 57.00H775.19A4.00 4.00 0 0 1 779.19 61.00V61.00A4.00 4.00 0 0 1 775.19 65.00H115.97Z" fill="#aace60" stroke="#1f232826" />
-  <text class="muted" x="787.2" y="66">50.0%</text>
+  <text class="muted" x="787.2" y="66">49.8%</text>
   <circle cx="20" cy="85" r="4" fill="#dea584" stroke="#1f232826" />
   <text class="strong" x="32" y="90">Rust</text>
   <path d="M115.97 81.00H506.95A4.00 4.00 0 0 1 510.95 85.00V85.00A4.00 4.00 0 0 1 506.95 89.00H115.97Z" fill="#dea584" stroke="#1f232826" />
-  <text class="muted" x="519.0" y="90">29.8%</text>
+  <text class="muted" x="519.0" y="90">29.7%</text>
   <circle cx="20" cy="109" r="4" fill="#3572A5" stroke="#1f232826" />
   <text class="strong" x="32" y="114">Python</text>
-  <path d="M115.97 105.00H195.63A4.00 4.00 0 0 1 199.63 109.00V109.00A4.00 4.00 0 0 1 195.63 113.00H115.97Z" fill="#3572A5" stroke="#1f232826" />
-  <text class="muted" x="207.6" y="114">6.3%</text>
+  <path d="M115.97 105.00H195.82A4.00 4.00 0 0 1 199.82 109.00V109.00A4.00 4.00 0 0 1 195.82 113.00H115.97Z" fill="#3572A5" stroke="#1f232826" />
+  <text class="muted" x="207.8" y="114">6.3%</text>
   <circle cx="20" cy="133" r="4" fill="#7e7eff" stroke="#1f232826" />
   <text class="strong" x="32" y="138">Nix</text>
-  <path d="M115.97 129.00H157.84A4.00 4.00 0 0 1 161.84 133.00V133.00A4.00 4.00 0 0 1 157.84 137.00H115.97Z" fill="#7e7eff" stroke="#1f232826" />
-  <text class="muted" x="169.8" y="138">3.5%</text>
+  <path d="M115.97 129.00H157.88A4.00 4.00 0 0 1 161.88 133.00V133.00A4.00 4.00 0 0 1 157.88 137.00H115.97Z" fill="#7e7eff" stroke="#1f232826" />
+  <text class="muted" x="169.9" y="138">3.4%</text>
   <circle cx="20" cy="157" r="4" fill="#f1e05a" stroke="#1f232826" />
   <text class="strong" x="32" y="162">JavaScript</text>
   <path d="M115.97 153.00H145.94A4.00 4.00 0 0 1 149.94 157.00V157.00A4.00 4.00 0 0 1 145.94 161.00H115.97Z" fill="#f1e05a" stroke="#1f232826" />
   <text class="muted" x="157.9" y="162">2.6%</text>
   <circle cx="20" cy="181" r="4" fill="#89e051" stroke="#1f232826" />
   <text class="strong" x="32" y="186">Shell</text>
-  <path d="M115.97 177.00H144.56A4.00 4.00 0 0 1 148.56 181.00V181.00A4.00 4.00 0 0 1 144.56 185.00H115.97Z" fill="#89e051" stroke="#1f232826" />
-  <text class="muted" x="156.6" y="186">2.5%</text>
+  <path d="M115.97 177.00H145.45A4.00 4.00 0 0 1 149.45 181.00V181.00A4.00 4.00 0 0 1 145.45 185.00H115.97Z" fill="#89e051" stroke="#1f232826" />
+  <text class="muted" x="157.5" y="186">2.5%</text>
   <circle cx="20" cy="205" r="4" fill="#ededed" stroke="#1f232826" />
   <text class="strong" x="32" y="210">Other</text>
-  <path d="M115.97 201.00H185.14A4.00 4.00 0 0 1 189.14 205.00V205.00A4.00 4.00 0 0 1 185.14 209.00H115.97Z" fill="#ededed" stroke="#1f232826" />
-  <text class="muted" x="197.1" y="210">5.5%</text>
+  <path d="M115.97 201.00H188.29A4.00 4.00 0 0 1 192.29 205.00V205.00A4.00 4.00 0 0 1 188.29 209.00H115.97Z" fill="#ededed" stroke="#1f232826" />
+  <text class="muted" x="200.3" y="210">5.7%</text>
 </svg>
